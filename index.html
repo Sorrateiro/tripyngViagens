@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>calculadora de viagens</title>
+     <link rel="stylesheet" href="estilos/FarstMobile.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=menu" />
+    <link rel="stylesheet" href="estilos/estilooutros.css">
+     <script src="js/script.js"></script>
+</head>
+
+<body>
+<header>
+    
+    <h1>Triping Viagens</h1>    
+    <span class="material-symbols-outlined" id="amburguer" onclick="menuclick()">
+menu
+</span>
+    <menu id="menu"> 
+        <ul>
+            <li><a href="#home" target="_blank" rel="noopener noreferrer">Início</a></li>
+            <li><a href="#about"  rel="noopener noreferrer">Sobre</a></li>
+            <li><a href="#contact" target="_blank" rel="noopener noreferrer">Contato</a></li>
+        </ul>
+    </menu>
+</header>
+<section id="home">
+    <h2>Bem-vindo à Triping Viagens!</h2>
+    <p>Planeje suas viagens de forma fácil e rápida com nossa calculadora de viagens. Descubra os melhores destinos, estime custos e aproveite ao máximo suas aventuras.</p>
+</section>
+<main>
+    <h2>Calculadora de Viagens</h2>
+    <p>Use nossa calculadora para estimar o tempo de viagem. Insira os detalhes abaixo para obter uma estimativa personalizada.</p>
+    <h1>Viagens Internacionais</h1>
+   <h2>De onde você pretende viajar?</h2>
+   <select name="Inicio" id="inicio">
+    <option value="Brasil">Brasil</option>
+    <option value="Estados Unidos">Estados Unidos</option>
+    <option value="Reino Unido">Reino Unido</option>
+    <option value="França">França</option>
+    <option value="Japão">Japão</option>
+   </select>
+    <h2>Para onde você pretende viajar?</h2>
+    <select name="Destino" id="fim">
+    <option value="Estados Unidos">Estados Unidos</option>
+    <option value="Reino Unido">Reino Unido</option>
+    <option value="França">França</option>
+    <option value="Japão">Japão</option>
+    </select>
+    <button type="button" onclick="calculateTravelTime()">Calcular Tempo</button>
+    <div id="result" class="resultado"></div>
+
+    
+</main>
+
+<footer>
+    <p>&copy; 2024 Triping Viagens. Todos os direitos reservados.</p><br>
+    <p>cnpj: 00.000.000/0001-00</p><br>
+    <p>Endereço: Rua Exemplo, 123, Cidade, Estado, CEP 00000-000</p><br>
+    <p>Telefone: (00) 0000-0000</p><br>
+    <p><a href="http://" target="_blank" rel="noopener noreferrer" id="about">sobre nós</a></p>
+</footer>
+
+</body>
+</html>
